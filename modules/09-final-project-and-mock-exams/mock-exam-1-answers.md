@@ -216,7 +216,7 @@ The checks do not depend on each other, so running them together saves time. All
 
 **51. C and D** · *Security and Safety*
 
-The first two are enforced in code. The others rely on the model that has just been fooled.
+The ownership check and the wait for a person are enforced in code. The others rely on the model that has just been fooled.
 
 **52. B** · *Model Selection and Optimization*
 
