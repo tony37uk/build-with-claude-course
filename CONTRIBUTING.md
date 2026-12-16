@@ -17,7 +17,7 @@ Open an issue with the page, what is wrong, and a link to the official documenta
 1. Use plain English and short sentences. Explain a term the first time it appears.
 2. Back up technical claims with a link to official documentation.
 3. Update the "Last checked" date on the module.
-4. For quiz questions, say why **every** answer is right or wrong.
+4. For quiz questions, say why **every** answer is right or wrong. Check that the right answer is not usually the longest.
 5. For lab changes, run the tests with `LAB=solution pytest`. They must all pass.
 
 By contributing, you agree that your work is shared under this project's licences.

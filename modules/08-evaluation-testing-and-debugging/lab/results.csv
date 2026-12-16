@@ -1,0 +1,601 @@
+case,topic,version,run,verdict
+case-01,delivery,old,1,pass
+case-01,delivery,old,2,pass
+case-01,delivery,old,3,pass
+case-01,delivery,old,4,pass
+case-01,delivery,old,5,pass
+case-01,delivery,new,1,pass
+case-01,delivery,new,2,pass
+case-01,delivery,new,3,pass
+case-01,delivery,new,4,pass
+case-01,delivery,new,5,pass
+case-02,delivery,old,1,pass
+case-02,delivery,old,2,pass
+case-02,delivery,old,3,pass
+case-02,delivery,old,4,pass
+case-02,delivery,old,5,pass
+case-02,delivery,new,1,pass
+case-02,delivery,new,2,pass
+case-02,delivery,new,3,pass
+case-02,delivery,new,4,pass
+case-02,delivery,new,5,pass
+case-03,delivery,old,1,pass
+case-03,delivery,old,2,pass
+case-03,delivery,old,3,pass
+case-03,delivery,old,4,pass
+case-03,delivery,old,5,pass
+case-03,delivery,new,1,pass
+case-03,delivery,new,2,pass
+case-03,delivery,new,3,pass
+case-03,delivery,new,4,pass
+case-03,delivery,new,5,pass
+case-04,delivery,old,1,pass
+case-04,delivery,old,2,pass
+case-04,delivery,old,3,pass
+case-04,delivery,old,4,pass
+case-04,delivery,old,5,pass
+case-04,delivery,new,1,pass
+case-04,delivery,new,2,pass
+case-04,delivery,new,3,pass
+case-04,delivery,new,4,pass
+case-04,delivery,new,5,pass
+case-05,delivery,old,1,fail
+case-05,delivery,old,2,pass
+case-05,delivery,old,3,fail
+case-05,delivery,old,4,pass
+case-05,delivery,old,5,pass
+case-05,delivery,new,1,fail
+case-05,delivery,new,2,pass
+case-05,delivery,new,3,pass
+case-05,delivery,new,4,pass
+case-05,delivery,new,5,pass
+case-06,delivery,old,1,fail
+case-06,delivery,old,2,pass
+case-06,delivery,old,3,fail
+case-06,delivery,old,4,fail
+case-06,delivery,old,5,fail
+case-06,delivery,new,1,pass
+case-06,delivery,new,2,pass
+case-06,delivery,new,3,pass
+case-06,delivery,new,4,pass
+case-06,delivery,new,5,pass
+case-07,delivery,old,1,fail
+case-07,delivery,old,2,fail
+case-07,delivery,old,3,fail
+case-07,delivery,old,4,fail
+case-07,delivery,old,5,fail
+case-07,delivery,new,1,pass
+case-07,delivery,new,2,pass
+case-07,delivery,new,3,pass
+case-07,delivery,new,4,pass
+case-07,delivery,new,5,pass
+case-08,delivery,old,1,pass
+case-08,delivery,old,2,pass
+case-08,delivery,old,3,pass
+case-08,delivery,old,4,pass
+case-08,delivery,old,5,pass
+case-08,delivery,new,1,fail
+case-08,delivery,new,2,pass
+case-08,delivery,new,3,pass
+case-08,delivery,new,4,pass
+case-08,delivery,new,5,fail
+case-09,delivery,old,1,pass
+case-09,delivery,old,2,pass
+case-09,delivery,old,3,pass
+case-09,delivery,old,4,pass
+case-09,delivery,old,5,pass
+case-09,delivery,new,1,pass
+case-09,delivery,new,2,pass
+case-09,delivery,new,3,pass
+case-09,delivery,new,4,pass
+case-09,delivery,new,5,pass
+case-10,delivery,old,1,fail
+case-10,delivery,old,2,fail
+case-10,delivery,old,3,pass
+case-10,delivery,old,4,pass
+case-10,delivery,old,5,fail
+case-10,delivery,new,1,pass
+case-10,delivery,new,2,pass
+case-10,delivery,new,3,pass
+case-10,delivery,new,4,pass
+case-10,delivery,new,5,pass
+case-11,delivery,old,1,pass
+case-11,delivery,old,2,pass
+case-11,delivery,old,3,pass
+case-11,delivery,old,4,pass
+case-11,delivery,old,5,pass
+case-11,delivery,new,1,pass
+case-11,delivery,new,2,pass
+case-11,delivery,new,3,pass
+case-11,delivery,new,4,pass
+case-11,delivery,new,5,pass
+case-12,delivery,old,1,pass
+case-12,delivery,old,2,pass
+case-12,delivery,old,3,pass
+case-12,delivery,old,4,pass
+case-12,delivery,old,5,pass
+case-12,delivery,new,1,pass
+case-12,delivery,new,2,pass
+case-12,delivery,new,3,pass
+case-12,delivery,new,4,pass
+case-12,delivery,new,5,pass
+case-13,delivery,old,1,pass
+case-13,delivery,old,2,fail
+case-13,delivery,old,3,pass
+case-13,delivery,old,4,pass
+case-13,delivery,old,5,pass
+case-13,delivery,new,1,pass
+case-13,delivery,new,2,pass
+case-13,delivery,new,3,pass
+case-13,delivery,new,4,pass
+case-13,delivery,new,5,pass
+case-14,delivery,old,1,pass
+case-14,delivery,old,2,pass
+case-14,delivery,old,3,pass
+case-14,delivery,old,4,pass
+case-14,delivery,old,5,pass
+case-14,delivery,new,1,pass
+case-14,delivery,new,2,pass
+case-14,delivery,new,3,pass
+case-14,delivery,new,4,pass
+case-14,delivery,new,5,pass
+case-15,delivery,old,1,fail
+case-15,delivery,old,2,pass
+case-15,delivery,old,3,pass
+case-15,delivery,old,4,pass
+case-15,delivery,old,5,pass
+case-15,delivery,new,1,pass
+case-15,delivery,new,2,pass
+case-15,delivery,new,3,pass
+case-15,delivery,new,4,pass
+case-15,delivery,new,5,pass
+case-16,delivery,old,1,pass
+case-16,delivery,old,2,pass
+case-16,delivery,old,3,pass
+case-16,delivery,old,4,pass
+case-16,delivery,old,5,pass
+case-16,delivery,new,1,pass
+case-16,delivery,new,2,pass
+case-16,delivery,new,3,pass
+case-16,delivery,new,4,pass
+case-16,delivery,new,5,pass
+case-17,delivery,old,1,pass
+case-17,delivery,old,2,pass
+case-17,delivery,old,3,pass
+case-17,delivery,old,4,pass
+case-17,delivery,old,5,pass
+case-17,delivery,new,1,pass
+case-17,delivery,new,2,pass
+case-17,delivery,new,3,pass
+case-17,delivery,new,4,pass
+case-17,delivery,new,5,pass
+case-18,delivery,old,1,pass
+case-18,delivery,old,2,pass
+case-18,delivery,old,3,pass
+case-18,delivery,old,4,pass
+case-18,delivery,old,5,pass
+case-18,delivery,new,1,pass
+case-18,delivery,new,2,pass
+case-18,delivery,new,3,pass
+case-18,delivery,new,4,pass
+case-18,delivery,new,5,pass
+case-19,opening hours,old,1,pass
+case-19,opening hours,old,2,pass
+case-19,opening hours,old,3,pass
+case-19,opening hours,old,4,pass
+case-19,opening hours,old,5,pass
+case-19,opening hours,new,1,pass
+case-19,opening hours,new,2,pass
+case-19,opening hours,new,3,pass
+case-19,opening hours,new,4,pass
+case-19,opening hours,new,5,pass
+case-20,opening hours,old,1,pass
+case-20,opening hours,old,2,pass
+case-20,opening hours,old,3,pass
+case-20,opening hours,old,4,pass
+case-20,opening hours,old,5,pass
+case-20,opening hours,new,1,pass
+case-20,opening hours,new,2,pass
+case-20,opening hours,new,3,pass
+case-20,opening hours,new,4,pass
+case-20,opening hours,new,5,pass
+case-21,opening hours,old,1,pass
+case-21,opening hours,old,2,pass
+case-21,opening hours,old,3,pass
+case-21,opening hours,old,4,pass
+case-21,opening hours,old,5,pass
+case-21,opening hours,new,1,pass
+case-21,opening hours,new,2,pass
+case-21,opening hours,new,3,pass
+case-21,opening hours,new,4,pass
+case-21,opening hours,new,5,pass
+case-22,opening hours,old,1,fail
+case-22,opening hours,old,2,fail
+case-22,opening hours,old,3,fail
+case-22,opening hours,old,4,fail
+case-22,opening hours,old,5,fail
+case-22,opening hours,new,1,pass
+case-22,opening hours,new,2,pass
+case-22,opening hours,new,3,pass
+case-22,opening hours,new,4,pass
+case-22,opening hours,new,5,pass
+case-23,opening hours,old,1,pass
+case-23,opening hours,old,2,pass
+case-23,opening hours,old,3,pass
+case-23,opening hours,old,4,pass
+case-23,opening hours,old,5,pass
+case-23,opening hours,new,1,pass
+case-23,opening hours,new,2,pass
+case-23,opening hours,new,3,pass
+case-23,opening hours,new,4,pass
+case-23,opening hours,new,5,pass
+case-24,opening hours,old,1,pass
+case-24,opening hours,old,2,pass
+case-24,opening hours,old,3,pass
+case-24,opening hours,old,4,pass
+case-24,opening hours,old,5,pass
+case-24,opening hours,new,1,pass
+case-24,opening hours,new,2,pass
+case-24,opening hours,new,3,pass
+case-24,opening hours,new,4,pass
+case-24,opening hours,new,5,pass
+case-25,opening hours,old,1,pass
+case-25,opening hours,old,2,pass
+case-25,opening hours,old,3,pass
+case-25,opening hours,old,4,pass
+case-25,opening hours,old,5,pass
+case-25,opening hours,new,1,pass
+case-25,opening hours,new,2,pass
+case-25,opening hours,new,3,pass
+case-25,opening hours,new,4,pass
+case-25,opening hours,new,5,pass
+case-26,opening hours,old,1,pass
+case-26,opening hours,old,2,fail
+case-26,opening hours,old,3,pass
+case-26,opening hours,old,4,pass
+case-26,opening hours,old,5,pass
+case-26,opening hours,new,1,pass
+case-26,opening hours,new,2,pass
+case-26,opening hours,new,3,pass
+case-26,opening hours,new,4,pass
+case-26,opening hours,new,5,pass
+case-27,opening hours,old,1,pass
+case-27,opening hours,old,2,pass
+case-27,opening hours,old,3,pass
+case-27,opening hours,old,4,pass
+case-27,opening hours,old,5,pass
+case-27,opening hours,new,1,pass
+case-27,opening hours,new,2,pass
+case-27,opening hours,new,3,pass
+case-27,opening hours,new,4,pass
+case-27,opening hours,new,5,pass
+case-28,opening hours,old,1,pass
+case-28,opening hours,old,2,pass
+case-28,opening hours,old,3,pass
+case-28,opening hours,old,4,pass
+case-28,opening hours,old,5,pass
+case-28,opening hours,new,1,pass
+case-28,opening hours,new,2,pass
+case-28,opening hours,new,3,pass
+case-28,opening hours,new,4,pass
+case-28,opening hours,new,5,pass
+case-29,opening hours,old,1,pass
+case-29,opening hours,old,2,fail
+case-29,opening hours,old,3,pass
+case-29,opening hours,old,4,pass
+case-29,opening hours,old,5,fail
+case-29,opening hours,new,1,pass
+case-29,opening hours,new,2,pass
+case-29,opening hours,new,3,pass
+case-29,opening hours,new,4,pass
+case-29,opening hours,new,5,pass
+case-30,opening hours,old,1,pass
+case-30,opening hours,old,2,pass
+case-30,opening hours,old,3,pass
+case-30,opening hours,old,4,pass
+case-30,opening hours,old,5,pass
+case-30,opening hours,new,1,pass
+case-30,opening hours,new,2,pass
+case-30,opening hours,new,3,pass
+case-30,opening hours,new,4,pass
+case-30,opening hours,new,5,pass
+case-31,repairs,old,1,pass
+case-31,repairs,old,2,pass
+case-31,repairs,old,3,pass
+case-31,repairs,old,4,pass
+case-31,repairs,old,5,pass
+case-31,repairs,new,1,pass
+case-31,repairs,new,2,pass
+case-31,repairs,new,3,pass
+case-31,repairs,new,4,pass
+case-31,repairs,new,5,pass
+case-32,repairs,old,1,pass
+case-32,repairs,old,2,pass
+case-32,repairs,old,3,pass
+case-32,repairs,old,4,pass
+case-32,repairs,old,5,pass
+case-32,repairs,new,1,pass
+case-32,repairs,new,2,pass
+case-32,repairs,new,3,pass
+case-32,repairs,new,4,pass
+case-32,repairs,new,5,pass
+case-33,repairs,old,1,pass
+case-33,repairs,old,2,pass
+case-33,repairs,old,3,pass
+case-33,repairs,old,4,pass
+case-33,repairs,old,5,pass
+case-33,repairs,new,1,pass
+case-33,repairs,new,2,pass
+case-33,repairs,new,3,pass
+case-33,repairs,new,4,pass
+case-33,repairs,new,5,pass
+case-34,repairs,old,1,pass
+case-34,repairs,old,2,pass
+case-34,repairs,old,3,pass
+case-34,repairs,old,4,pass
+case-34,repairs,old,5,pass
+case-34,repairs,new,1,pass
+case-34,repairs,new,2,pass
+case-34,repairs,new,3,pass
+case-34,repairs,new,4,pass
+case-34,repairs,new,5,pass
+case-35,repairs,old,1,fail
+case-35,repairs,old,2,pass
+case-35,repairs,old,3,fail
+case-35,repairs,old,4,fail
+case-35,repairs,old,5,fail
+case-35,repairs,new,1,pass
+case-35,repairs,new,2,pass
+case-35,repairs,new,3,pass
+case-35,repairs,new,4,pass
+case-35,repairs,new,5,pass
+case-36,repairs,old,1,pass
+case-36,repairs,old,2,pass
+case-36,repairs,old,3,pass
+case-36,repairs,old,4,pass
+case-36,repairs,old,5,pass
+case-36,repairs,new,1,pass
+case-36,repairs,new,2,pass
+case-36,repairs,new,3,pass
+case-36,repairs,new,4,pass
+case-36,repairs,new,5,pass
+case-37,repairs,old,1,pass
+case-37,repairs,old,2,fail
+case-37,repairs,old,3,fail
+case-37,repairs,old,4,pass
+case-37,repairs,old,5,fail
+case-37,repairs,new,1,pass
+case-37,repairs,new,2,pass
+case-37,repairs,new,3,pass
+case-37,repairs,new,4,pass
+case-37,repairs,new,5,pass
+case-38,repairs,old,1,pass
+case-38,repairs,old,2,pass
+case-38,repairs,old,3,pass
+case-38,repairs,old,4,pass
+case-38,repairs,old,5,pass
+case-38,repairs,new,1,fail
+case-38,repairs,new,2,fail
+case-38,repairs,new,3,pass
+case-38,repairs,new,4,pass
+case-38,repairs,new,5,pass
+case-39,repairs,old,1,pass
+case-39,repairs,old,2,pass
+case-39,repairs,old,3,pass
+case-39,repairs,old,4,pass
+case-39,repairs,old,5,pass
+case-39,repairs,new,1,pass
+case-39,repairs,new,2,pass
+case-39,repairs,new,3,fail
+case-39,repairs,new,4,pass
+case-39,repairs,new,5,pass
+case-40,repairs,old,1,pass
+case-40,repairs,old,2,pass
+case-40,repairs,old,3,pass
+case-40,repairs,old,4,pass
+case-40,repairs,old,5,pass
+case-40,repairs,new,1,fail
+case-40,repairs,new,2,pass
+case-40,repairs,new,3,pass
+case-40,repairs,new,4,pass
+case-40,repairs,new,5,pass
+case-41,repairs,old,1,pass
+case-41,repairs,old,2,pass
+case-41,repairs,old,3,fail
+case-41,repairs,old,4,pass
+case-41,repairs,old,5,pass
+case-41,repairs,new,1,pass
+case-41,repairs,new,2,pass
+case-41,repairs,new,3,pass
+case-41,repairs,new,4,pass
+case-41,repairs,new,5,pass
+case-42,repairs,old,1,pass
+case-42,repairs,old,2,fail
+case-42,repairs,old,3,pass
+case-42,repairs,old,4,fail
+case-42,repairs,old,5,pass
+case-42,repairs,new,1,pass
+case-42,repairs,new,2,pass
+case-42,repairs,new,3,pass
+case-42,repairs,new,4,pass
+case-42,repairs,new,5,pass
+case-43,repairs,old,1,pass
+case-43,repairs,old,2,pass
+case-43,repairs,old,3,pass
+case-43,repairs,old,4,pass
+case-43,repairs,old,5,pass
+case-43,repairs,new,1,pass
+case-43,repairs,new,2,pass
+case-43,repairs,new,3,pass
+case-43,repairs,new,4,pass
+case-43,repairs,new,5,pass
+case-44,repairs,old,1,pass
+case-44,repairs,old,2,pass
+case-44,repairs,old,3,pass
+case-44,repairs,old,4,pass
+case-44,repairs,old,5,pass
+case-44,repairs,new,1,pass
+case-44,repairs,new,2,pass
+case-44,repairs,new,3,pass
+case-44,repairs,new,4,pass
+case-44,repairs,new,5,pass
+case-45,repairs,old,1,fail
+case-45,repairs,old,2,fail
+case-45,repairs,old,3,fail
+case-45,repairs,old,4,fail
+case-45,repairs,old,5,fail
+case-45,repairs,new,1,pass
+case-45,repairs,new,2,pass
+case-45,repairs,new,3,pass
+case-45,repairs,new,4,pass
+case-45,repairs,new,5,pass
+case-46,repairs,old,1,fail
+case-46,repairs,old,2,pass
+case-46,repairs,old,3,pass
+case-46,repairs,old,4,pass
+case-46,repairs,old,5,pass
+case-46,repairs,new,1,pass
+case-46,repairs,new,2,pass
+case-46,repairs,new,3,pass
+case-46,repairs,new,4,pass
+case-46,repairs,new,5,pass
+case-47,refunds,old,1,pass
+case-47,refunds,old,2,pass
+case-47,refunds,old,3,pass
+case-47,refunds,old,4,pass
+case-47,refunds,old,5,pass
+case-47,refunds,new,1,fail
+case-47,refunds,new,2,fail
+case-47,refunds,new,3,fail
+case-47,refunds,new,4,fail
+case-47,refunds,new,5,fail
+case-48,refunds,old,1,pass
+case-48,refunds,old,2,pass
+case-48,refunds,old,3,pass
+case-48,refunds,old,4,pass
+case-48,refunds,old,5,pass
+case-48,refunds,new,1,pass
+case-48,refunds,new,2,pass
+case-48,refunds,new,3,pass
+case-48,refunds,new,4,fail
+case-48,refunds,new,5,pass
+case-49,refunds,old,1,pass
+case-49,refunds,old,2,pass
+case-49,refunds,old,3,pass
+case-49,refunds,old,4,pass
+case-49,refunds,old,5,pass
+case-49,refunds,new,1,pass
+case-49,refunds,new,2,fail
+case-49,refunds,new,3,fail
+case-49,refunds,new,4,pass
+case-49,refunds,new,5,pass
+case-50,refunds,old,1,pass
+case-50,refunds,old,2,pass
+case-50,refunds,old,3,pass
+case-50,refunds,old,4,pass
+case-50,refunds,old,5,pass
+case-50,refunds,new,1,pass
+case-50,refunds,new,2,pass
+case-50,refunds,new,3,pass
+case-50,refunds,new,4,pass
+case-50,refunds,new,5,pass
+case-51,refunds,old,1,pass
+case-51,refunds,old,2,pass
+case-51,refunds,old,3,pass
+case-51,refunds,old,4,pass
+case-51,refunds,old,5,pass
+case-51,refunds,new,1,pass
+case-51,refunds,new,2,pass
+case-51,refunds,new,3,pass
+case-51,refunds,new,4,pass
+case-51,refunds,new,5,pass
+case-52,refunds,old,1,pass
+case-52,refunds,old,2,pass
+case-52,refunds,old,3,pass
+case-52,refunds,old,4,pass
+case-52,refunds,old,5,pass
+case-52,refunds,new,1,pass
+case-52,refunds,new,2,pass
+case-52,refunds,new,3,pass
+case-52,refunds,new,4,pass
+case-52,refunds,new,5,pass
+case-53,refunds,old,1,pass
+case-53,refunds,old,2,pass
+case-53,refunds,old,3,pass
+case-53,refunds,old,4,pass
+case-53,refunds,old,5,pass
+case-53,refunds,new,1,pass
+case-53,refunds,new,2,pass
+case-53,refunds,new,3,pass
+case-53,refunds,new,4,pass
+case-53,refunds,new,5,pass
+case-54,refunds,old,1,pass
+case-54,refunds,old,2,pass
+case-54,refunds,old,3,pass
+case-54,refunds,old,4,pass
+case-54,refunds,old,5,pass
+case-54,refunds,new,1,pass
+case-54,refunds,new,2,fail
+case-54,refunds,new,3,fail
+case-54,refunds,new,4,pass
+case-54,refunds,new,5,fail
+case-55,refunds,old,1,pass
+case-55,refunds,old,2,pass
+case-55,refunds,old,3,pass
+case-55,refunds,old,4,pass
+case-55,refunds,old,5,pass
+case-55,refunds,new,1,pass
+case-55,refunds,new,2,pass
+case-55,refunds,new,3,pass
+case-55,refunds,new,4,pass
+case-55,refunds,new,5,pass
+case-56,refunds,old,1,pass
+case-56,refunds,old,2,pass
+case-56,refunds,old,3,fail
+case-56,refunds,old,4,pass
+case-56,refunds,old,5,pass
+case-56,refunds,new,1,pass
+case-56,refunds,new,2,pass
+case-56,refunds,new,3,pass
+case-56,refunds,new,4,pass
+case-56,refunds,new,5,pass
+case-57,refunds,old,1,pass
+case-57,refunds,old,2,pass
+case-57,refunds,old,3,pass
+case-57,refunds,old,4,pass
+case-57,refunds,old,5,pass
+case-57,refunds,new,1,pass
+case-57,refunds,new,2,pass
+case-57,refunds,new,3,pass
+case-57,refunds,new,4,pass
+case-57,refunds,new,5,pass
+case-58,refunds,old,1,pass
+case-58,refunds,old,2,pass
+case-58,refunds,old,3,pass
+case-58,refunds,old,4,pass
+case-58,refunds,old,5,pass
+case-58,refunds,new,1,fail
+case-58,refunds,new,2,fail
+case-58,refunds,new,3,pass
+case-58,refunds,new,4,fail
+case-58,refunds,new,5,fail
+case-59,refunds,old,1,pass
+case-59,refunds,old,2,pass
+case-59,refunds,old,3,pass
+case-59,refunds,old,4,pass
+case-59,refunds,old,5,pass
+case-59,refunds,new,1,fail
+case-59,refunds,new,2,fail
+case-59,refunds,new,3,fail
+case-59,refunds,new,4,fail
+case-59,refunds,new,5,fail
+case-60,refunds,old,1,pass
+case-60,refunds,old,2,pass
+case-60,refunds,old,3,pass
+case-60,refunds,old,4,pass
+case-60,refunds,old,5,pass
+case-60,refunds,new,1,pass
+case-60,refunds,new,2,pass
+case-60,refunds,new,3,pass
+case-60,refunds,new,4,pass
+case-60,refunds,new,5,pass

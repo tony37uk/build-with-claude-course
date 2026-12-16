@@ -11,7 +11,7 @@ A prompt sorts emails by urgency. Tests show that it is wrong mainly on emails t
 - **A.** Add "Be very careful with urgency"
 - **B.** Say that urgency depends on the problem and not the tone, and add examples of polite but serious emails
 - **C.** Raise `max_tokens`
-- **D.** Add ten examples of angry emails
+- **D.** Add ten examples of angry emails, so that Claude can see more clearly what an urgent message usually looks like
 
 <details><summary>Answer</summary>
 
@@ -29,7 +29,7 @@ A prompt sorts emails by urgency. Tests show that it is wrong mainly on emails t
 After moving to a recent model, an assistant searches the web for almost every question, even simple sums. The system prompt says "IMPORTANT: You MUST ALWAYS search if in doubt!" What should you do first?
 
 - **A.** Remove the search tool
-- **B.** Add "NEVER search for simple questions!"
+- **B.** Add "NEVER search for simple questions!" on the next line
 - **C.** Ask Claude to explain each search
 - **D.** Replace it with a calm statement of when to search
 
@@ -69,7 +69,7 @@ Where should you put "Never quote a price without checking the price list" in a 
 You fixed a prompt that failed on refund questions. What makes it most likely that the fix will last?
 
 - **A.** A note in the team chat
-- **B.** Writing the rule three times in the prompt
+- **B.** Writing the rule three times in the prompt, at the start, the middle and the end
 - **C.** Adding the failed cases to the tests that run on every prompt change
 - **D.** Testing the refund questions once more
 
@@ -151,7 +151,7 @@ A policy assistant sounds confident about topics its documents do not cover. Whi
 - **A.** Ask for longer answers, with more explanation
 - **B.** Lower the effort
 - **C.** Tell it to reply `NOT_FOUND` when the documents have no answer, and test with such questions
-- **D.** Add more examples of good answers
+- **D.** Add more examples of good answers, so that Claude sees the standard that you expect from every reply
 
 <details><summary>Answer</summary>
 
@@ -208,7 +208,7 @@ A team has 60 pages of product guides that change about once a month. Customers 
 
 A retrieval system gives a wrong answer about warranties. The correct page exists, but your log shows that it was not among the passages sent to Claude. What should you change?
 
-- **A.** The wording of the system prompt
+- **A.** The wording of the system prompt, to tell Claude to look harder for warranties
 - **B.** The model, to a higher tier
 - **C.** The search: how pages are split, matched or how many are sent
 - **D.** `max_tokens`

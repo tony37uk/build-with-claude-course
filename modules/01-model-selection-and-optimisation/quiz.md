@@ -9,7 +9,7 @@ These questions were written for this course. They are not real exam questions.
 Your invoice sorter on Opus 5.5 sometimes puts the same invoice in different categories. A teammate suggests setting `temperature` to 0. What is the best response?
 
 - **A.** Do it, as temperature 0 gives the same answer every time
-- **B.** Use `top_p: 0.1` instead, which has the same effect
+- **B.** Use `top_p: 0.1` instead, which has the same effect and still works on the newest models, so nothing else needs to change
 - **C.** Accept it, as nothing can be done about random variation
 - **D.** Give clear rules and examples for the borderline cases, and limit the answer to a fixed list of categories
 
@@ -30,7 +30,7 @@ After you move a chatbot to Opus 5.5, output costs rise, yet the replies custome
 
 - **A.** `usage.output_tokens_details.thinking_tokens`
 - **B.** `cache_read_input_tokens`
-- **C.** The length of the system prompt
+- **C.** The length of the system prompt, which may have grown during the move
 - **D.** The number of customers
 
 <details><summary>Answer</summary>
@@ -71,7 +71,7 @@ A research agent on Sonnet 5.5 was set to `low` effort to save money. It now ans
 - **A.** Raise `max_tokens`
 - **B.** Raise the effort and compare the results on known examples
 - **C.** Add more search tools
-- **D.** Move to a model with a larger context window
+- **D.** Move to a model with a larger context window, so that more sources fit
 
 <details><summary>Answer</summary>
 
@@ -110,7 +110,7 @@ A team begins a difficult contract-analysis project with the cheapest model. Res
 
 - **A.** Started with a capable model to show that the task can be done, then stepped down
 - **B.** Written a longer prompt
-- **C.** Run the cheap model three times and taken the most common answer
+- **C.** Run the cheap model three times on each contract and taken the most common of the three answers
 - **D.** Chosen the model with the largest context window
 
 <details><summary>Answer</summary>
@@ -148,7 +148,7 @@ You plan to move from an older model to Opus 5.5. At the same time, a colleague 
 
 Overnight, every request from one old service begins to fail with a 404 `not_found_error`. Nothing was released. The other services, on newer models, are fine. What is the most likely cause?
 
-- **A.** The API key has expired
+- **A.** The API key has expired, and needs to be replaced
 - **B.** The model it uses has been retired
 - **C.** The service is overloaded
 - **D.** It has reached its spend cap

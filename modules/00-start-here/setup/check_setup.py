@@ -18,7 +18,7 @@ for name, ready, fix in checks:
 if os.getenv("ANTHROPIC_API_KEY"):
     print("[ok]      API key is set (not tested)")
 else:
-    print("[later]   No API key. You do not need one for the labs in modules 1 to 3")
+    print("[later]   No API key. You do not need one until the final project")
 
 ready = all(ok for _, ok, _ in checks)
 print("\nYou are ready to start." if ready else "\nFix the missing items, then run this again.")

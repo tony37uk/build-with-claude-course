@@ -17,6 +17,11 @@ jobs:
           - 01-model-selection-and-optimisation
           - 02-applications-and-integration
           - 03-prompt-and-context-engineering
+          - 04-tools-and-mcp
+          - 05-agents-and-workflows
+          - 06-claude-code
+          - 07-security-and-safety
+          - 08-evaluation-testing-and-debugging
     defaults:
       run:
         working-directory: modules/${{ matrix.module }}/lab

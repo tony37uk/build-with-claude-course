@@ -6,17 +6,17 @@ Both the November and December 2026 guides are numbered 1.1, so check the **effe
 
 | Domain | Weight | Skill | Module |
 |---|---|---|---|
-| Agents and Workflows | 17% | Architecture and Runtime Selection | 5 |
-| | | Agent SDK Construction and Hooks | 5 |
-| | | Agent Pattern Diagnosis | 5 |
+| Agents and Workflows | 17% | Architecture and Runtime Selection | **5**, lessons 1, 4, 5 |
+| | | Agent SDK Construction and Hooks | **5**, lessons 2, 3 and lab |
+| | | Agent Pattern Diagnosis | **5**, lesson 6 and lab |
 | Applications and Integration | 20% | Messages API Mechanics | **2**, lessons 1, 2, 4, 5 |
 | | | Application Boundary and Surface Behavior | **2**, lesson 6 |
 | | | Configuration and SDLC Integration | **2**, lesson 7 |
 | | | Integration Resilience | **2**, lessons 2, 3, 4 and lab |
-| Claude Code | 8% | Claude Code Operation | 6 |
-| | | Claude Code Customization and Extension | 6 |
-| Eval, Testing, and Debugging | 10% | Evaluation Design | 8 |
-| | | Failure-Mode Diagnosis | 8 |
+| Claude Code | 8% | Claude Code Operation | **6**, lessons 1, 2, 4 |
+| | | Claude Code Customization and Extension | **6**, lesson 3 and lab |
+| Eval, Testing, and Debugging | 10% | Evaluation Design | **8**, lessons 1 to 3 and lab |
+| | | Failure-Mode Diagnosis | **8**, lesson 4 |
 | Model Selection and Optimization | 12% | Generation Mechanics and Model Options | **1**, lessons 1 to 3 |
 | | | Model Tier Selection and Release Planning | **1**, lessons 4, 5 |
 | | | Cost Diagnosis and Optimization | **1**, lessons 6, 7 and lab |
@@ -24,9 +24,9 @@ Both the November and December 2026 guides are numbered 1.1, so check the **effe
 | | | Prompt Revision | **3**, lessons 1, 2 |
 | | | Structured Output and Defensive Parsing | **3**, lesson 3 and lab |
 | | | Grounding and Source Citation | **3**, lessons 4, 5 and lab |
-| Security and Safety | 8% | Prompt Injection and Jailbreak Defense | 7 |
-| | | Deterministic Guardrails and Least Privilege | 7 |
-| | | API Key and Credential Handling | 7 |
-| Tools and MCP | 10% | Tool Design and Response Shaping | 4 |
-| | | MCP Server Development and Integration | 4 |
-| | | Capability Mechanism Selection | 4 |
+| Security and Safety | 8% | Prompt Injection and Jailbreak Defense | **7**, lessons 1, 2 and lab |
+| | | Deterministic Guardrails and Least Privilege | **7**, lesson 3 and lab |
+| | | API Key and Credential Handling | **7**, lesson 4 |
+| Tools and MCP | 10% | Tool Design and Response Shaping | **4**, lessons 1 to 3 and lab |
+| | | MCP Server Development and Integration | **4**, lesson 4 and lab |
+| | | Capability Mechanism Selection | **4**, lesson 5 |

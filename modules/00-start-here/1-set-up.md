@@ -1,6 +1,6 @@
 # 1. Set up your computer
 
-You need Python 3.10 or later, Git and a code editor. An API key is useful but **not required for the labs in modules 1 to 3**.
+You need Python 3.10 or later, Git and a code editor. An API key is useful but **not required for the labs**. You need one for the final project.
 
 ## Get the course
 

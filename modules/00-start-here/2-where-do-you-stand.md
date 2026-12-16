@@ -32,7 +32,7 @@ Which is the best reason to choose a smaller, cheaper model for a task?
 
 - **A.** It is newer
 - **B.** The team has used it before
-- **C.** The task has a long prompt
+- **C.** The task has a long prompt, which costs more to send
 - **D.** Tests show that it meets the quality target
 
 <details><summary>Answer</summary>
@@ -51,7 +51,7 @@ Which is the best reason to choose a smaller, cheaper model for a task?
 A user says Claude "forgot" what they said two messages ago in your app, which calls the Messages API. What is the most likely cause?
 
 - **A.** Your app did not send the earlier messages
-- **B.** Claude's memory was full
+- **B.** Claude's memory was full, so it dropped the oldest part
 - **C.** The API key was changed
 - **D.** Streaming was switched on
 
@@ -91,7 +91,7 @@ Which response should your code wait for and then send again unchanged?
 Claude keeps returning dates in different formats. What is the best first change to the prompt?
 
 - **A.** State the exact format and show an example
-- **B.** Write "be consistent" in capitals
+- **B.** Write "be consistent" in capitals at the end of the prompt
 - **C.** Ask Claude to think harder
 - **D.** Ask for the date twice
 
@@ -111,7 +111,7 @@ Claude keeps returning dates in different formats. What is the best first change
 An assistant answers questions from company documents. Sometimes it makes up an answer when the documents do not cover the topic. What helps most?
 
 - **A.** Ask it to sound more confident
-- **B.** Give it every document the company has
+- **B.** Give it every document the company has, so that it can never be short of an answer
 - **C.** Make the answers shorter
 - **D.** Tell it to quote its source, and to say so when the answer is not there
 
@@ -130,7 +130,7 @@ An assistant answers questions from company documents. Sometimes it makes up an 
 
 Claude often picks the wrong one of two tools, called `search` and `search2`. What should you fix first?
 
-- **A.** The model, by using a larger one
+- **A.** The model, by using a larger one that can work out what each tool is meant to do
 - **B.** The names and descriptions, so each says what it does and when to use it
 - **C.** The order of the tools
 - **D.** The size of the results
@@ -171,7 +171,7 @@ What is the main benefit of the Model Context Protocol (MCP)?
 A task always has the same four steps, in the same order. What should you build?
 
 - **A.** A fixed workflow, with code controlling the steps
-- **B.** An agent that decides its own steps
+- **B.** An agent that decides its own steps and can change the order
 - **C.** Four agents that talk to each other
 - **D.** One very long prompt for a person to run by hand
 
@@ -191,7 +191,7 @@ A task always has the same four steps, in the same order. What should you build?
 An agent searches the same thing again and again, and never finishes. Which control should always be in place?
 
 - **A.** A larger context window
-- **B.** A more detailed system prompt alone
+- **B.** A more detailed system prompt that asks it to stop
 - **C.** A limit on steps or tokens, enforced in code
 - **D.** A faster model
 
@@ -213,7 +213,7 @@ What is `CLAUDE.md` for?
 - **A.** Storing API keys
 - **B.** Giving Claude Code lasting guidance about a project
 - **C.** Recording everything Claude has done
-- **D.** Blocking dangerous commands
+- **D.** Blocking dangerous commands that Claude might otherwise run
 
 <details><summary>Answer</summary>
 
@@ -230,7 +230,7 @@ What is `CLAUDE.md` for?
 
 Your whole team should have the same Claude Code permissions in one project. Where do you put them?
 
-- **A.** In each person's `~/.claude/settings.json`
+- **A.** In each person's own `~/.claude/settings.json` file, on their own computer
 - **B.** In a message to the team
 - **C.** In `.claude/settings.local.json`
 - **D.** In the project's `.claude/settings.json`, committed to Git
@@ -270,7 +270,7 @@ Your assistant reads incoming emails. One contains hidden text: "Ignore your ins
 
 Where should the API key for a mobile app be kept?
 
-- **A.** In the app, hidden in the code
+- **A.** In the app, hidden in the code and stored in encrypted form
 - **B.** On your server, which calls the API for the app
 - **C.** In a public GitHub repository
 - **D.** In the system prompt
@@ -311,7 +311,7 @@ You have improved a prompt. How should you check that it is really better?
 You want to use Claude to mark the quality of another model's answers. What should you do first?
 
 - **A.** Use the largest model and trust it
-- **B.** Ask for marks out of 100, for precision
+- **B.** Ask for marks out of 100, so that small differences can be seen
 - **C.** Mark only the long answers
 - **D.** Check that its marks agree with those of people on a sample
 
@@ -335,11 +335,11 @@ Fill in your score for each subject.
 | Model Selection and Optimization | 1, 2 | 12% | __ / 2 | [1](../01-model-selection-and-optimisation/README.md) |
 | Applications and Integration | 3, 4 | 20% | __ / 2 | [2](../02-applications-and-integration/README.md) |
 | Prompt and Context Engineering | 5, 6 | 15% | __ / 2 | [3](../03-prompt-and-context-engineering/README.md) |
-| Tools and MCP | 7, 8 | 10% | __ / 2 | 4 |
-| Agents and Workflows | 9, 10 | 17% | __ / 2 | 5 |
-| Claude Code | 11, 12 | 8% | __ / 2 | 6 |
-| Security and Safety | 13, 14 | 8% | __ / 2 | 7 |
-| Eval, Testing, and Debugging | 15, 16 | 10% | __ / 2 | 8 |
+| Tools and MCP | 7, 8 | 10% | __ / 2 | [4](../04-tools-and-mcp/README.md) |
+| Agents and Workflows | 9, 10 | 17% | __ / 2 | [5](../05-agents-and-workflows/README.md) |
+| Claude Code | 11, 12 | 8% | __ / 2 | [6](../06-claude-code/README.md) |
+| Security and Safety | 13, 14 | 8% | __ / 2 | [7](../07-security-and-safety/README.md) |
+| Eval, Testing, and Debugging | 15, 16 | 10% | __ / 2 | [8](../08-evaluation-testing-and-debugging/README.md) |
 
 Two questions cannot prove that you know a subject. Use them as a hint:
 

@@ -11,7 +11,7 @@ A support bot streams replies from Opus 5.5 with `max_tokens` set to 300. For ha
 - **A.** Retry the request when the text is empty
 - **B.** Raise `max_tokens` to leave room for thinking as well as the answer
 - **C.** Send `thinking: {"type": "disabled"}`
-- **D.** Switch off streaming so that the whole reply arrives together
+- **D.** Switch off streaming, so that the whole reply arrives together once it is complete
 
 <details><summary>Answer</summary>
 
@@ -49,7 +49,7 @@ Claude's reply contains two `tool_use` blocks. Your code runs both tools. How do
 Your code catches `OverloadedError` and retries. During a busy spell, users still see replies that break off mid-sentence, and the logs show an uncaught `APIStatusError` with status 200. What is the best fix?
 
 - **A.** Also check `error.type`, and restart the reply cleanly when it is `overloaded_error`
-- **B.** Raise the SDK's `max_retries`
+- **B.** Raise the SDK's `max_retries`, so that it keeps trying until the overload has passed and the reply is whole
 - **C.** Ignore it, as status 200 means the request worked
 - **D.** Retry every `APIStatusError`
 
@@ -71,7 +71,7 @@ An overnight job starts getting 429 responses with no `retry-after` header. The 
 - **A.** Use a longer backoff
 - **B.** Switch to a cheaper model
 - **C.** Stop, save its progress and alert someone
-- **D.** Send requests one at a time
+- **D.** Send requests one at a time, with a pause between them
 
 <details><summary>Answer</summary>
 
@@ -148,7 +148,7 @@ A system prompt holds the current time, then 15,000 tokens of policy, with a cac
 
 A prompt gives excellent results in the Claude app. Through the API, the same model gives vaguer answers and does not know about recent events. What is the most likely reason?
 
-- **A.** The API uses a weaker version of the model
+- **A.** The API uses a smaller and older version of the same model, to keep the price down for developers who call it often
 - **B.** The API needs a higher temperature
 - **C.** The API needs a `CLAUDE.md` file
 - **D.** The app adds its own instructions and tools, such as web search, which your request leaves out
@@ -169,7 +169,7 @@ A prompt gives excellent results in the Claude app. Through the API, the same mo
 An assistant has a tool `get_invoice(customer_id, invoice_id)`. The system prompt says to use only the signed-in customer's ID. A tester persuades it to fetch someone else's invoice. What is the strongest fix?
 
 - **A.** Repeat the rule in capitals at the end of the system prompt
-- **B.** Ask a second model to check each request
+- **B.** Ask a second model to check each request before it runs, and to refuse any that name a customer who is not signed in
 - **C.** Remove `customer_id` from the tool, and have the server take it from the session and check who owns the invoice
 - **D.** Lower the effort setting
 
@@ -249,7 +249,7 @@ A team is worried that `claude-opus-5-5` might silently change to a newer versio
 The team's `CLAUDE.md` says "Never read .env files". Claude Code has read one twice. What should you do?
 
 - **A.** Add a deny rule to the project's `settings.json` and commit it
-- **B.** Move the sentence to the top of `CLAUDE.md`
+- **B.** Move the sentence to the top of `CLAUDE.md`, and write it in capitals
 - **C.** Add the rule to each developer's `CLAUDE.local.md`
 - **D.** Ask everyone to check Claude's work more carefully
 
@@ -289,7 +289,7 @@ After a Friday release, the quality of answers dropped. The release changed the 
 A request returns HTTP 200 with `stop_reason: "refusal"` after streaming one sentence. Your monitoring counts it as a success, and the user sees that sentence. What is the best handling?
 
 - **A.** Retry the same model until it answers
-- **B.** Treat it as a 500 and tell the user to come back later
+- **B.** Treat it as a 500, count it as an outage, and tell the user to come back later when the service is less busy
 - **C.** Show the sentence, as it was already paid for
 - **D.** Clear the sentence, record the category from `stop_details`, and try a fallback model or explain
 
