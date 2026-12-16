@@ -1,0 +1,31 @@
+name: Labs
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  solutions:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        module:
+          - 01-model-selection-and-optimisation
+          - 02-applications-and-integration
+          - 03-prompt-and-context-engineering
+    defaults:
+      run:
+        working-directory: modules/${{ matrix.module }}/lab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+        env:
+          LAB: solution
